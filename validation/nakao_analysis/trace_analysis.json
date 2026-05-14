@@ -1,0 +1,575 @@
+{
+  "overall": {
+    "detected_run_count": 3,
+    "event_count_by_layer": {
+      "context_lifecycle": 13,
+      "ngap_ingress": 13,
+      "ue_procedure": 7
+    },
+    "event_count_by_type": {
+      "AMF_UE_CONTEXT_CREATE": 3,
+      "GUTI_ASSOCIATED": 3,
+      "NGAP_INITIAL_UE_MESSAGE": 3,
+      "NGAP_UPLINK_NAS_TRANSPORT": 10,
+      "PDU_SESSION_ESTABLISHMENT_REQUEST": 1,
+      "RAN_UE_CONTEXT_CREATE": 3,
+      "RAN_UE_CONTEXT_RELEASE": 1,
+      "REGISTRATION_COMPLETE": 3,
+      "REGISTRATION_REQUEST": 3,
+      "SUPI_ASSOCIATED": 3
+    },
+    "event_count_total": 33,
+    "events_missing_required_fields": 0,
+    "input_files": [
+      "validation/nakao_registration/amf_event_trace.registration_only.jsonl",
+      "validation/nakao_pdu_request/amf_event_trace.pdu_request.jsonl"
+    ],
+    "pdu_request_observed": true,
+    "ran_context_release_observed": true,
+    "registration_complete_observed": true,
+    "unique_guti_count": 2,
+    "unique_supi_count": 1,
+    "validation_error_count": 0
+  },
+  "runs": [
+    {
+      "duration_ms": 323.984,
+      "end_timestamp": "2026-05-14T07:56:51.100445Z",
+      "event_count_by_layer": {
+        "context_lifecycle": 4,
+        "ngap_ingress": 4,
+        "ue_procedure": 2
+      },
+      "event_count_by_type": {
+        "AMF_UE_CONTEXT_CREATE": 1,
+        "GUTI_ASSOCIATED": 1,
+        "NGAP_INITIAL_UE_MESSAGE": 1,
+        "NGAP_UPLINK_NAS_TRANSPORT": 3,
+        "RAN_UE_CONTEXT_CREATE": 1,
+        "REGISTRATION_COMPLETE": 1,
+        "REGISTRATION_REQUEST": 1,
+        "SUPI_ASSOCIATED": 1
+      },
+      "event_count_total": 10,
+      "events": [
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "RAN_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 1,
+          "pdu_session_id": null,
+          "procedure": "AmfRan.NewRanUe",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776461Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_INITIAL_UE_MESSAGE",
+          "guti": null,
+          "layer": "ngap_ingress",
+          "line": 2,
+          "pdu_session_id": null,
+          "procedure": "handleInitialUEMessageMain",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776560Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "AMF_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 3,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.NewAmfUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776632Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "GUTI_ASSOCIATED",
+          "guti": "20893cafe0000000001",
+          "layer": "context_lifecycle",
+          "line": 4,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AllocateGutiToUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776639Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "REGISTRATION_REQUEST",
+          "guti": "20893cafe0000000001",
+          "layer": "ue_procedure",
+          "line": 5,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationRequest",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776691Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 6,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.804074Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 7,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:50.817303Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "SUPI_ASSOCIATED",
+          "guti": "20893cafe0000000001",
+          "layer": "context_lifecycle",
+          "line": 8,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AddAmfUeToUePool",
+          "ran_ue_ngap_id": null,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:50.898560Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 9,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:51.100378Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "REGISTRATION_COMPLETE",
+          "guti": "20893cafe0000000001",
+          "layer": "ue_procedure",
+          "line": 10,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationComplete",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:51.100445Z"
+        }
+      ],
+      "pdu_request_observed": false,
+      "ran_context_release_observed": false,
+      "registration_complete_observed": true,
+      "run_id": "run_001",
+      "source_file": "validation/nakao_registration/amf_event_trace.registration_only.jsonl",
+      "start_timestamp": "2026-05-14T07:56:50.776461Z",
+      "time_initial_ue_to_registration_complete_ms": 323.885,
+      "time_initial_ue_to_registration_request_ms": 0.131,
+      "time_ran_context_create_to_release_ms": null,
+      "time_registration_complete_to_pdu_request_ms": null,
+      "time_registration_request_to_registration_complete_ms": 323.754,
+      "time_registration_request_to_supi_associated_ms": 121.869,
+      "unique_amf_ue_ngap_id": [
+        1
+      ],
+      "unique_guti": [
+        "20893cafe0000000001"
+      ],
+      "unique_ran_ue_ngap_id": [
+        1
+      ],
+      "unique_supi": [
+        "imsi-208930000000001"
+      ]
+    },
+    {
+      "duration_ms": 323.984,
+      "end_timestamp": "2026-05-14T07:56:51.100445Z",
+      "event_count_by_layer": {
+        "context_lifecycle": 4,
+        "ngap_ingress": 4,
+        "ue_procedure": 2
+      },
+      "event_count_by_type": {
+        "AMF_UE_CONTEXT_CREATE": 1,
+        "GUTI_ASSOCIATED": 1,
+        "NGAP_INITIAL_UE_MESSAGE": 1,
+        "NGAP_UPLINK_NAS_TRANSPORT": 3,
+        "RAN_UE_CONTEXT_CREATE": 1,
+        "REGISTRATION_COMPLETE": 1,
+        "REGISTRATION_REQUEST": 1,
+        "SUPI_ASSOCIATED": 1
+      },
+      "event_count_total": 10,
+      "events": [
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "RAN_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 1,
+          "pdu_session_id": null,
+          "procedure": "AmfRan.NewRanUe",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776461Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_INITIAL_UE_MESSAGE",
+          "guti": null,
+          "layer": "ngap_ingress",
+          "line": 2,
+          "pdu_session_id": null,
+          "procedure": "handleInitialUEMessageMain",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776560Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "AMF_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 3,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.NewAmfUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776632Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "GUTI_ASSOCIATED",
+          "guti": "20893cafe0000000001",
+          "layer": "context_lifecycle",
+          "line": 4,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AllocateGutiToUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776639Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "REGISTRATION_REQUEST",
+          "guti": "20893cafe0000000001",
+          "layer": "ue_procedure",
+          "line": 5,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationRequest",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.776691Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 6,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T07:56:50.804074Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 7,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:50.817303Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "SUPI_ASSOCIATED",
+          "guti": "20893cafe0000000001",
+          "layer": "context_lifecycle",
+          "line": 8,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AddAmfUeToUePool",
+          "ran_ue_ngap_id": null,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:50.898560Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000001",
+          "layer": "ngap_ingress",
+          "line": 9,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:51.100378Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "REGISTRATION_COMPLETE",
+          "guti": "20893cafe0000000001",
+          "layer": "ue_procedure",
+          "line": 10,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationComplete",
+          "ran_ue_ngap_id": 1,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T07:56:51.100445Z"
+        }
+      ],
+      "pdu_request_observed": false,
+      "ran_context_release_observed": false,
+      "registration_complete_observed": true,
+      "run_id": "run_002",
+      "source_file": "validation/nakao_pdu_request/amf_event_trace.pdu_request.jsonl",
+      "start_timestamp": "2026-05-14T07:56:50.776461Z",
+      "time_initial_ue_to_registration_complete_ms": 323.885,
+      "time_initial_ue_to_registration_request_ms": 0.131,
+      "time_ran_context_create_to_release_ms": null,
+      "time_registration_complete_to_pdu_request_ms": null,
+      "time_registration_request_to_registration_complete_ms": 323.754,
+      "time_registration_request_to_supi_associated_ms": 121.869,
+      "unique_amf_ue_ngap_id": [
+        1
+      ],
+      "unique_guti": [
+        "20893cafe0000000001"
+      ],
+      "unique_ran_ue_ngap_id": [
+        1
+      ],
+      "unique_supi": [
+        "imsi-208930000000001"
+      ]
+    },
+    {
+      "duration_ms": 296.59,
+      "end_timestamp": "2026-05-14T09:18:29.516690Z",
+      "event_count_by_layer": {
+        "context_lifecycle": 5,
+        "ngap_ingress": 5,
+        "ue_procedure": 3
+      },
+      "event_count_by_type": {
+        "AMF_UE_CONTEXT_CREATE": 1,
+        "GUTI_ASSOCIATED": 1,
+        "NGAP_INITIAL_UE_MESSAGE": 1,
+        "NGAP_UPLINK_NAS_TRANSPORT": 4,
+        "PDU_SESSION_ESTABLISHMENT_REQUEST": 1,
+        "RAN_UE_CONTEXT_CREATE": 1,
+        "RAN_UE_CONTEXT_RELEASE": 1,
+        "REGISTRATION_COMPLETE": 1,
+        "REGISTRATION_REQUEST": 1,
+        "SUPI_ASSOCIATED": 1
+      },
+      "event_count_total": 13,
+      "events": [
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "RAN_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 11,
+          "pdu_session_id": null,
+          "procedure": "AmfRan.NewRanUe",
+          "ran_ue_ngap_id": 2,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.220100Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "NGAP_INITIAL_UE_MESSAGE",
+          "guti": null,
+          "layer": "ngap_ingress",
+          "line": 12,
+          "pdu_session_id": null,
+          "procedure": "handleInitialUEMessageMain",
+          "ran_ue_ngap_id": 2,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.220114Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "AMF_UE_CONTEXT_CREATE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 13,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.NewAmfUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.220157Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "GUTI_ASSOCIATED",
+          "guti": "20893cafe0000000002",
+          "layer": "context_lifecycle",
+          "line": 14,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AllocateGutiToUe",
+          "ran_ue_ngap_id": null,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.220160Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "REGISTRATION_REQUEST",
+          "guti": "20893cafe0000000002",
+          "layer": "ue_procedure",
+          "line": 15,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationRequest",
+          "ran_ue_ngap_id": 2,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.220187Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000002",
+          "layer": "ngap_ingress",
+          "line": 16,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 2,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.238775Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000002",
+          "layer": "ngap_ingress",
+          "line": 17,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 2,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.250263Z"
+        },
+        {
+          "amf_ue_ngap_id": 1,
+          "event_type": "RAN_UE_CONTEXT_RELEASE",
+          "guti": null,
+          "layer": "context_lifecycle",
+          "line": 18,
+          "pdu_session_id": null,
+          "procedure": "RanUe.Remove",
+          "ran_ue_ngap_id": 1,
+          "supi": null,
+          "timestamp": "2026-05-14T09:18:29.250694Z"
+        },
+        {
+          "amf_ue_ngap_id": null,
+          "event_type": "SUPI_ASSOCIATED",
+          "guti": "20893cafe0000000002",
+          "layer": "context_lifecycle",
+          "line": 19,
+          "pdu_session_id": null,
+          "procedure": "AMFContext.AddAmfUeToUePool",
+          "ran_ue_ngap_id": null,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.314647Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000002",
+          "layer": "ngap_ingress",
+          "line": 20,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 2,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.516355Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "REGISTRATION_COMPLETE",
+          "guti": "20893cafe0000000002",
+          "layer": "ue_procedure",
+          "line": 21,
+          "pdu_session_id": null,
+          "procedure": "HandleRegistrationComplete",
+          "ran_ue_ngap_id": 2,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.516446Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "NGAP_UPLINK_NAS_TRANSPORT",
+          "guti": "20893cafe0000000002",
+          "layer": "ngap_ingress",
+          "line": 22,
+          "pdu_session_id": null,
+          "procedure": "handleUplinkNASTransportMain",
+          "ran_ue_ngap_id": 2,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.516625Z"
+        },
+        {
+          "amf_ue_ngap_id": 2,
+          "event_type": "PDU_SESSION_ESTABLISHMENT_REQUEST",
+          "guti": "20893cafe0000000002",
+          "layer": "ue_procedure",
+          "line": 23,
+          "pdu_session_id": 1,
+          "procedure": "transport5GSMMessage",
+          "ran_ue_ngap_id": 2,
+          "supi": "imsi-208930000000001",
+          "timestamp": "2026-05-14T09:18:29.516690Z"
+        }
+      ],
+      "pdu_request_observed": true,
+      "ran_context_release_observed": true,
+      "registration_complete_observed": true,
+      "run_id": "run_003",
+      "source_file": "validation/nakao_pdu_request/amf_event_trace.pdu_request.jsonl",
+      "start_timestamp": "2026-05-14T09:18:29.220100Z",
+      "time_initial_ue_to_registration_complete_ms": 296.332,
+      "time_initial_ue_to_registration_request_ms": 0.073,
+      "time_ran_context_create_to_release_ms": 30.594,
+      "time_registration_complete_to_pdu_request_ms": 0.244,
+      "time_registration_request_to_registration_complete_ms": 296.259,
+      "time_registration_request_to_supi_associated_ms": 94.46,
+      "unique_amf_ue_ngap_id": [
+        2,
+        1
+      ],
+      "unique_guti": [
+        "20893cafe0000000002"
+      ],
+      "unique_ran_ue_ngap_id": [
+        2,
+        1
+      ],
+      "unique_supi": [
+        "imsi-208930000000001"
+      ]
+    }
+  ],
+  "validation_errors": []
+}

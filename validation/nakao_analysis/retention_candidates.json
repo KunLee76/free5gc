@@ -1,0 +1,126 @@
+{
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "candidate_id": "run_001-registration-metadata",
+      "confidence": "medium",
+      "constraints": [
+        "Do not retain raw NAS security keys.",
+        "Do not assume full security context reuse without correctness checks.",
+        "Retain metadata only until a future runtime design proves safety."
+      ],
+      "evidence_events": [
+        "SUPI_ASSOCIATED",
+        "GUTI_ASSOCIATED",
+        "REGISTRATION_COMPLETE"
+      ],
+      "guti": "20893cafe0000000001",
+      "reason": "successful_registration_metadata_candidate",
+      "run_id": "run_001",
+      "suggested_retention_targets": [
+        "amf_ue_context_metadata",
+        "guti_mapping_metadata",
+        "subscription_slice_dnn_metadata",
+        "security_context_status_metadata"
+      ],
+      "supi": "imsi-208930000000001"
+    },
+    {
+      "candidate_id": "run_002-registration-metadata",
+      "confidence": "medium",
+      "constraints": [
+        "Do not retain raw NAS security keys.",
+        "Do not assume full security context reuse without correctness checks.",
+        "Retain metadata only until a future runtime design proves safety."
+      ],
+      "evidence_events": [
+        "SUPI_ASSOCIATED",
+        "GUTI_ASSOCIATED",
+        "REGISTRATION_COMPLETE"
+      ],
+      "guti": "20893cafe0000000001",
+      "reason": "successful_registration_metadata_candidate",
+      "run_id": "run_002",
+      "suggested_retention_targets": [
+        "amf_ue_context_metadata",
+        "guti_mapping_metadata",
+        "subscription_slice_dnn_metadata",
+        "security_context_status_metadata"
+      ],
+      "supi": "imsi-208930000000001"
+    },
+    {
+      "candidate_id": "run_003-registration-metadata",
+      "confidence": "medium",
+      "constraints": [
+        "Do not retain raw NAS security keys.",
+        "Do not assume full security context reuse without correctness checks.",
+        "Retain metadata only until a future runtime design proves safety."
+      ],
+      "evidence_events": [
+        "SUPI_ASSOCIATED",
+        "GUTI_ASSOCIATED",
+        "REGISTRATION_COMPLETE"
+      ],
+      "guti": "20893cafe0000000002",
+      "reason": "successful_registration_metadata_candidate",
+      "run_id": "run_003",
+      "suggested_retention_targets": [
+        "amf_ue_context_metadata",
+        "guti_mapping_metadata",
+        "subscription_slice_dnn_metadata",
+        "security_context_status_metadata"
+      ],
+      "supi": "imsi-208930000000001"
+    },
+    {
+      "candidate_id": "run_003-pdu-request-metadata",
+      "confidence": "medium",
+      "constraints": [
+        "Request-only evidence does not validate full PDU session success.",
+        "NSSF/SMF/UPF behavior must be evaluated separately.",
+        "No raw keys or full security context are proposed for retention."
+      ],
+      "evidence_events": [
+        "REGISTRATION_COMPLETE",
+        "NGAP_UPLINK_NAS_TRANSPORT",
+        "PDU_SESSION_ESTABLISHMENT_REQUEST"
+      ],
+      "guti": "20893cafe0000000002",
+      "reason": "pdu_request_after_registration_candidate",
+      "run_id": "run_003",
+      "suggested_retention_targets": [
+        "amf_ue_context_metadata",
+        "guti_mapping_metadata",
+        "subscription_slice_dnn_metadata",
+        "recent_nf_discovery_metadata",
+        "security_context_status_metadata"
+      ],
+      "supi": "imsi-208930000000001"
+    },
+    {
+      "candidate_id": "run_003-ran-release-metadata",
+      "confidence": "low",
+      "constraints": [
+        "RAN transport bindings should not be retained.",
+        "Only metadata-level retention should be considered."
+      ],
+      "evidence_events": [
+        "RAN_UE_CONTEXT_RELEASE"
+      ],
+      "guti": "20893cafe0000000002",
+      "reason": "ran_context_release_observed_candidate",
+      "run_id": "run_003",
+      "suggested_retention_targets": [
+        "amf_ue_context_metadata",
+        "guti_mapping_metadata"
+      ],
+      "supi": "imsi-208930000000001"
+    }
+  ],
+  "generated_from": [
+    "validation/nakao_registration/amf_event_trace.registration_only.jsonl",
+    "validation/nakao_pdu_request/amf_event_trace.pdu_request.jsonl"
+  ],
+  "safety_note": "Metadata-oriented candidates only. Do not retain raw NAS security keys or assume full security context reuse without additional correctness and security checks."
+}

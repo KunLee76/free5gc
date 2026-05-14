@@ -1,0 +1,113 @@
+UERANSIM v3.2.8
+[2026-05-14 17:18:29.219] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-05-14 17:18:29.219] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-05-14 17:18:29.219] [nas] [info] Selected plmn[208/93]
+[2026-05-14 17:18:29.219] [rrc] [info] Selected cell plmn[208/93] tac[1] category[SUITABLE]
+[2026-05-14 17:18:29.219] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-05-14 17:18:29.219] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-05-14 17:18:29.219] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-05-14 17:18:29.219] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:18:29.219] [nas] [debug] Sending Initial Registration
+[2026-05-14 17:18:29.219] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-05-14 17:18:29.219] [rrc] [debug] Sending RRC Setup Request
+[2026-05-14 17:18:29.219] [rrc] [info] RRC connection established
+[2026-05-14 17:18:29.219] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-05-14 17:18:29.219] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-05-14 17:18:29.238] [nas] [debug] Authentication Request received
+[2026-05-14 17:18:29.238] [nas] [debug] Received SQN [000000000025]
+[2026-05-14 17:18:29.238] [nas] [debug] SQN-MS [000000000000]
+[2026-05-14 17:18:29.249] [nas] [debug] Security Mode Command received
+[2026-05-14 17:18:29.249] [nas] [debug] Selected integrity[2] ciphering[0]
+[2026-05-14 17:18:29.315] [nas] [debug] Registration accept received
+[2026-05-14 17:18:29.315] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-05-14 17:18:29.315] [nas] [debug] Sending Registration Complete
+[2026-05-14 17:18:29.315] [nas] [info] Initial Registration is successful
+[2026-05-14 17:18:29.315] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:18:29.315] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:18:29.517] [nas] [debug] Configuration Update Command received
+[2026-05-14 17:18:46.236] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:18:46.236] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:19:02.252] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:19:02.252] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:19:18.268] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:19:18.268] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:19:34.284] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:19:34.284] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:19:50.300] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:19:50.300] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:19:50.693] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:19:50.693] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:20:07.317] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:20:07.317] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:20:23.333] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:20:23.333] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:20:39.349] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:20:39.349] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:20:55.365] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:20:55.365] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:21:11.381] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:21:11.381] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:21:12.076] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:21:12.076] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:21:28.398] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:21:28.398] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:21:44.414] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:21:44.414] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:22:00.430] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:22:00.430] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:22:16.446] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:22:16.446] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:22:32.462] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:22:32.462] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:22:32.540] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:22:32.540] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:22:49.479] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:22:49.479] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:23:05.495] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:23:05.495] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:23:21.511] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:23:21.511] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:23:37.527] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:23:37.527] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:23:53.543] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:23:53.543] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:23:54.014] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:23:54.014] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:24:10.560] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:24:10.560] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:24:26.576] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:24:26.576] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:24:42.592] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:24:42.592] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:24:58.608] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:24:58.608] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:25:14.624] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:25:14.624] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:25:15.488] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:25:15.488] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:25:31.641] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:25:31.641] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:25:47.657] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:25:47.657] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:26:03.673] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:26:03.673] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:26:19.689] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:26:19.689] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:26:35.705] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:26:35.705] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:26:35.861] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:26:35.861] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:26:52.722] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:26:52.722] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:27:08.738] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:27:08.738] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:27:24.754] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:27:24.754] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:27:40.770] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:27:40.770] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:27:56.786] [nas] [error] PDU Session Establishment procedure failure, no response from the network after 5 attempts
+[2026-05-14 17:27:56.786] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-05-14 17:27:57.335] [nas] [debug] Sending PDU Session Establishment Request
+[2026-05-14 17:27:57.335] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-05-14 17:28:13.803] [nas] [warning] Retransmitting PDU Session Establishment Request due to T3580 expiry
+[2026-05-14 17:28:13.803] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
